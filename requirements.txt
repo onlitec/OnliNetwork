@@ -1,0 +1,23 @@
+# OnliNetwork v2.0.0 - Dependências
+# Ferramenta Avançada de Análise de Rede
+
+# Interface Gráfica (já incluído no Python)
+# tkinter - Interface gráfica principal
+
+# Bibliotecas padrão utilizadas:
+# - socket: Testes de conexão TCP
+# - subprocess: Execução de comandos ping
+# - threading: Execução assíncrona de testes
+# - json: Exportação de relatórios
+# - datetime: Timestamps e logs
+# - time: Controle de tempo e intervalos
+# - platform: Detecção do sistema operacional
+# - os, sys: Operações do sistema
+
+# Nota: OnliNetwork v2.0.0 foi desenvolvido para usar apenas
+# bibliotecas padrão do Python, não requerendo instalações adicionais.
+
+# Para executar:
+# python onlinetwork.py
+
+# Versão mínima do Python recomendada: 3.6+
